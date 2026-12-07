@@ -3,6 +3,10 @@
 Prebuilt `ffmpeg` and `ffprobe` that the Flex apps download. One release per build; the app checks the SHA-256 it
 was built with before it installs anything.
 
+## Changing it
+
+How to publish a new build, mirror BtbN's, and speed downloads up: [MAINTAINING.md](MAINTAINING.md).
+
 ## Licence
 
 The Mac build is **LGPL 2.1 or later** (configured without `--enable-gpl` and without `--enable-nonfree`). Windows
